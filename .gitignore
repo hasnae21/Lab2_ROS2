@@ -1,0 +1,10 @@
+/build/
+/install/
+/log/
+*.swp
+*.swo
+.vscode/
+__pycache__/
+*.pyc
+colcon_*.sh
+setup.*
